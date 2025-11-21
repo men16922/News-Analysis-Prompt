@@ -1,0 +1,80 @@
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Byte-compiled
+*.so
+
+# ===========================
+# OS / Editor metadata
+# ===========================
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm / IntelliJ
+.idea/
+
+# ===========================
+# Logs / Outputs
+# ===========================
+*.log
+logs/
+*.out
+*.err
+
+# ===========================
+# Environment / Secrets
+# ===========================
+.env            # explicit .env
+.env.*          # .env.local, .env.dev, .env.prod 등
+*.env           # any *.env
+credentials.json
+token.json
+
+# AWS / Google / Slack Keys
+*.pem
+*.key
+*.json
+.slack/
+*.token
+
+# ===========================
+# Build artifacts
+# ===========================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ===========================
+# Caches
+# ===========================
+.cache/
+.mypy_cache/
+.pytest_cache/
+pip-wheel-metadata/
+
+# ===========================
+# Misc
+# ===========================
+tmp/
+temp/
